@@ -1,4 +1,5 @@
+set -x
 for i in *.c
 do
-    gcc $i -o ${i%.c} -O3
+    gcc $i -o ${i%.c} -g
 done
